@@ -6,7 +6,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-10%2F11-0078D4?logo=windows&logoColor=white)
-![License: MIT](https://img.shields.io/badge/License-MIT-green)
+![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue)
 ![Version](https://img.shields.io/badge/version-2.6.1-blue)
 
 </div>
@@ -115,7 +115,10 @@ THIRD_PARTY_NOTICES.md   # лицензии сторонних компонен�
 
 ## 📄 Лицензия
 
-Код проекта распространяется под лицензией **MIT** — см. [LICENSE](LICENSE).
+Copyright (C) 2026 Martyjen.
+
+Код проекта распространяется под лицензией **GNU General Public License v3.0**
+(или любой более поздней версии) — см. [LICENSE](LICENSE).
 Сторонние библиотеки (Tkinter, pyserial, esptool и др.) сохраняют свои лицензии,
 см. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
